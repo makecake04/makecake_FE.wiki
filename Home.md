@@ -64,6 +64,8 @@ React
 
 Redux(v7.2.6), redux-thunk(v2.4.1), immer(v9.0.12), redux-actions(v2.6.5)
 
+react-intersection-observer(v8.33.1), react-modal(v3.14.4), sweetalert2(v11.4.7), smoothscroll-polyfill(v0.4.4), slick-carousel(v1.8.1), dotenv(v16.0.0), compressorjs(v1.1.1), 
+
 Axios(v0.26.0)
 
 fabric(v5.2.1)
